@@ -137,5 +137,9 @@ If you're still stuck, just open an issue in this repository with:
 ## Authors
 
 - **xovren**  
-  - GitHub: [@xovren](https://github.com/xovren)  
-  - This is my first (or one of my first) Python projects — feel free to say hi or suggest improvements!
+  - GitHub: [@xovren](https://github.com/xovren)
+
+## Version History
+
+- 0.1
+    - Initial Release
